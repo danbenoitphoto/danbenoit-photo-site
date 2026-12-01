@@ -68,7 +68,7 @@ function done(){var ok=document.getElementById('form-ok');if(ok){ok.style.displa
 function fallback(){var lines=[];data.forEach(function(v,k){if(k.charAt(0)!=='_')lines.push(k+': '+v);});
  location.href='mailto:Dan@DanBenoit.com?subject='+encodeURIComponent('Website inquiry - Dan Benoit Photo')+'&body='+encodeURIComponent(lines.join(NL));done();}
 var obj={};data.forEach(function(v,k){if(k!=='_honey')obj[k]=v;});
- fetch('https://formsubmit.co/ajax/dan@danbenoit.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(obj)}).then(function(r){if(r.ok)done();else fallback();}).catch(fallback);
+ fetch('https://formsubmit.co/ajax/5083292d6a91648eb50c2e8e8cf5a904',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(obj)}).then(function(r){if(r.ok)done();else fallback();}).catch(fallback);
 });})();
 document.querySelectorAll("[data-year]").forEach(function(el){el.textContent=new Date().getFullYear();});
 
