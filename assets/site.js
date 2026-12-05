@@ -38,7 +38,7 @@ setTimeout(function(){document.querySelectorAll('.reveal:not(.in)').forEach(func
   window.addEventListener('scroll',onScroll,{passive:true});onScroll();
   if(top)top.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
 })();
-// Site intro: fleet standard (Nov 27, 2026) — plays ONCE per session (sessionStorage intro_seen), real Skip button, auto-dismiss ~3.4s; EN/FR toggle, logo/Home clicks and back-button restores never replay it. During the sting it still offers PHOTO (this site) or WEB (web.danbenoit.com).
+// Site intro: DAN'S GATEWAY RULE (Dec 5, 2026) — plays ONCE per session (sessionStorage intro_seen); NO skip button and NO auto-dismiss: the intro stays until the visitor picks PHOTO (this site) or WEB (web.danbenoit.com). EN/FR toggle, logo/Home clicks and back-button restores never replay it.
 (function(){var el=document.getElementById('intro');if(!el)return;
 var seen=false;try{seen=sessionStorage.getItem('intro_seen')==='1';}catch(e){}
 if(seen){el.remove();return;}
@@ -48,11 +48,8 @@ var web=document.getElementById('introWeb');if(web&&location.pathname.indexOf('/
 if(web)web.addEventListener('click',function(){try{sessionStorage.setItem('intro_seen','1');}catch(e){}});
 var photo=document.getElementById('introPhoto');
 if(photo)photo.addEventListener('click',function(e){e.stopPropagation();bye();});
-var skip=document.getElementById('introSkip');
-if(skip)skip.addEventListener('click',function(e){e.stopPropagation();bye();});
 el.addEventListener('click',function(){el.classList.add('show');});
 setTimeout(function(){el.classList.add('show');},2600);
-setTimeout(bye,3400);
 window.addEventListener('pageshow',function(e){if(e.persisted){try{if(sessionStorage.getItem('intro_seen')==='1'&&el.parentNode)el.remove();}catch(err){}}});})();
 // v6.6: contact form — prefill from ?service=&date=, submit via FormSubmit AJAX to Dan's inbox (dan@danbenoit.com, fleet standard Nov 27, 2026; was Web3Forms), fall back to the visitor's email app
 (function(){var form=document.getElementById('inquiry');if(!form)return;
