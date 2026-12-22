@@ -51,21 +51,48 @@ if(photo)photo.addEventListener('click',function(e){e.stopPropagation();bye();})
 el.addEventListener('click',function(){el.classList.add('show');});
 setTimeout(function(){el.classList.add('show');},2600);
 window.addEventListener('pageshow',function(e){if(e.persisted){try{if(sessionStorage.getItem('intro_seen')==='1'&&el.parentNode)el.remove();}catch(err){}}});})();
-// v6.6: contact form — prefill from ?service=&date=, submit via FormSubmit AJAX to Dan's inbox (dan@danbenoit.com, fleet standard Nov 27, 2026; was Web3Forms), fall back to the visitor's email app
+// Contact form — prefill from ?service=&date=, submit in-page via Dan's central
+// dbw-forms endpoint (Dec 15, 2026). Success shows ONLY
+// after the sender accepts (HTTP ok + ok:true). On failure the typed text
+// stays put and an honest error shows the call/email fallback. No mail app.
 (function(){var form=document.getElementById('inquiry');if(!form)return;
-var NL=String.fromCharCode(10);
+var fr=(document.documentElement.getAttribute('lang')||'en').indexOf('fr')===0;
 var q=new URLSearchParams(location.search);
 var svc=q.get('service'),dt=q.get('date');
 var sel=form.querySelector('[name="service"]'),dti=form.querySelector('[name="date"]');
 if(sel&&svc){for(var i=0;i<sel.options.length;i++){if(sel.options[i].value===svc)sel.selectedIndex=i;}}
 if(dti&&dt)dti.value=dt;
+var rendered=form.querySelector('input[name="rendered_at"]');
+if(rendered)rendered.value=String(Date.now());
+var T=fr?{sending:'Envoi en cours…',send:'Envoyer le message',
+ err:"Désolé, votre message n'est pas passé. Le formulaire ne s'envoie pas ? Appelez ou textez le 613-889-2215, ou écrivez à dan@danbenoit.com. Votre texte est toujours là, vous pouvez réessayer."}
+ :{sending:'Sending…',send:'Send message',
+ err:'Sorry, your message did not go through. Form not sending? Call or text 613-889-2215, or email dan@danbenoit.com. Your text is still here, you can try again.'};
 form.addEventListener('submit',function(ev){ev.preventDefault();
-var data=new FormData(form);
-function done(){var ok=document.getElementById('form-ok');if(ok){ok.style.display='block';ok.scrollIntoView({behavior:'smooth',block:'center'});}form.reset();}
-function fallback(){var lines=[];data.forEach(function(v,k){if(k.charAt(0)!=='_')lines.push(k+': '+v);});
- location.href='mailto:Dan@DanBenoit.com?subject='+encodeURIComponent('Website inquiry - Dan Benoit Photo')+'&body='+encodeURIComponent(lines.join(NL));done();}
-var obj={};data.forEach(function(v,k){if(k!=='_honey')obj[k]=v;});
- fetch('https://formsubmit.co/ajax/5083292d6a91648eb50c2e8e8cf5a904',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(obj)}).then(function(r){if(r.ok)done();else fallback();}).catch(fallback);
+var btn=form.querySelector('button[type="submit"]');
+var ok=document.getElementById('form-ok'),err=document.getElementById('form-err');
+var obj={};new FormData(form).forEach(function(v,k){obj[k]=v;});
+obj.site='dbw-photo';obj.lang=fr?'fr':'en';obj.page=location.pathname;
+if(ok)ok.style.display='none';
+if(err)err.style.display='none';
+if(btn){btn.disabled=true;btn.textContent=T.sending;}
+function fail(){if(err){err.textContent=T.err;err.style.display='block';err.scrollIntoView({behavior:'smooth',block:'center'});}
+ if(btn){btn.disabled=false;btn.textContent=T.send;}}
+fetch('https://dbw-forms.dan-273.workers.dev/v1/submit',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(obj)})
+ .then(function(r){return r.json().catch(function(){return {};}).then(function(j){j._httpOk=r.ok;return j;});})
+ .then(function(j){if(j&&j._httpOk&&j.ok===true){
+   form.reset();
+   if(rendered)rendered.value=String(Date.now());
+   if(ok){ok.style.display='block';ok.scrollIntoView({behavior:'smooth',block:'center'});}
+   if(btn){btn.disabled=false;btn.textContent=T.send;}
+ }else{fail();}}).catch(fail);
 });})();
 document.querySelectorAll("[data-year]").forEach(function(el){el.textContent=new Date().getFullYear();});
+
+/* animated light/dark switch (Dan, Dec 10 2026) */
+(function(){var b=document.querySelector('.theme-switch');if(!b)return;
+function paint(){b.querySelector('.knob').textContent=document.documentElement.getAttribute('data-theme')==='dark'?'☾':'☀';}
+paint();b.addEventListener('click',function(){var h=document.documentElement;
+var next=h.getAttribute('data-theme')==='dark'?'light':'dark';h.setAttribute('data-theme',next);
+try{localStorage.setItem('dbp-theme',next);}catch(e){}paint();});})();
 
