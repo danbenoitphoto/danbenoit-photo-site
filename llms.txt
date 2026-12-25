@@ -47,7 +47,10 @@ Embrun, Russell, Rockland, Casselman, Limoges, Orléans, Clarence-Rockland, Otta
 - Contact en français : https://danbenoit.com/fr/contact/
 
 ## Reviews and service area
-- Google profile rating recorded December 18, 2026: 5.0 stars from 9 reviews. Read current reviews on Google or Facebook; no review text is copied into this file.
+- Read current reviews on the Google Business Profile: https://g.page/r/CY8lailx5H6vEAE (no review text is copied into this file, so the rating shown here can never go stale).
+- GoodFirms profile: https://www.goodfirms.co/company/dan-benoit-photography-and-web-solutions
+- Dan Benoit Photo is the photography side of Dan Benoit Photography and Web Solutions. Dan Benoit Web (https://web.danbenoit.com/) is the website side. Same owner, same phone 613-889-2215.
+- Markdown version of every page for AI agents: add index.md to any page URL, for example https://danbenoit.com/index.md and https://danbenoit.com/fr/index.md
 - Based in Embrun with no public street address. Service area: Embrun, Russell, Casselman, Limoges, Rockland, Wendover, Orléans, Ottawa, Prescott-Russell and Eastern Ontario.
 - Websites for local businesses are Dan Benoit Web: https://web.danbenoit.com/ (français : https://web.danbenoit.com/fr/)
 

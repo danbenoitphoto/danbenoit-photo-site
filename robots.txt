@@ -25,4 +25,10 @@ Allow: /
 User-agent: Applebot
 Allow: /
 
+User-agent: DuckAssistBot
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
 Sitemap: https://danbenoit.com/sitemap.xml
