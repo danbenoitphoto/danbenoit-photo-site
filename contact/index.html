@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0b1f3a">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https:; media-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; connect-src 'self' https://dbw-forms.dan-273.workers.dev https://www.google-analytics.com https://www.googletagmanager.com; frame-src https://www.youtube-nocookie.com; form-action 'self' https://dbw-forms.dan-273.workers.dev; base-uri 'self'">
 <script>document.documentElement.className+=" js";</script>
 <script>(function(){try{var t=localStorage.getItem('dbp-theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
 <title>Contact Dan Benoit Photo | Embrun & Ottawa Photographer</title>
@@ -76,11 +77,11 @@ Location: Embrun, Ontario, Canada</p>
 <input type="hidden" name="rendered_at" value="">
 <div aria-hidden="true" style="position:absolute;left:-9999px;top:-9999px;height:0;overflow:hidden"><label>Leave this field empty<input type="text" name="company_website" tabindex="-1" autocomplete="off"></label></div>
 <div class="row">
-<label>Your name *<input type="text" name="name" required autocomplete="name"></label>
-<label>Email *<input type="email" name="email" required autocomplete="email"></label>
+<label>Your name *<input type="text" name="name" required autocomplete="name" maxlength="120"></label>
+<label>Email *<input type="email" name="email" required autocomplete="email" maxlength="254"></label>
 </div>
 <div class="row">
-<label>Phone (optional)<input type="tel" name="phone" autocomplete="tel"></label>
+<label>Phone (optional)<input type="tel" name="phone" autocomplete="tel" maxlength="30"></label>
 <label>What can I help with?<select name="service">
 <option value="Wedding">Wedding</option>
 <option value="Portrait">Portraits / family</option>
@@ -93,7 +94,7 @@ Location: Embrun, Ontario, Canada</p>
 </select></label>
 </div>
 <label>Event date (if you have one)<input type="date" name="date"></label>
-<label>Your message *<textarea name="message" required></textarea></label>
+<label>Your message *<textarea name="message" required maxlength="4000"></textarea></label>
 <button class="btn gold" type="submit" style="border:0;cursor:pointer;justify-self:start">Send message</button>
 <p class="form-note">Your details are only used to reply to your message.</p>
 <p class="form-note">Form not sending? Call or text <a href="tel:+16138892215">613-889-2215</a> or email <a href="mailto:dan@danbenoit.com">dan@danbenoit.com</a>.</p>
