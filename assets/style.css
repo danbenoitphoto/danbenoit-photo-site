@@ -531,3 +531,76 @@ form.inquiry input:focus,form.inquiry select:focus,form.inquiry textarea:focus{o
 }
 @media(prefers-reduced-motion:reduce){.hero h1,.hero p,.hero .btn,.intro-proof{animation:none!important;transform:none!important}}
 
+/* ===== photo-first services + de-bored sections (Dec 27, 2026) ===== */
+.svc-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:16px;margin:8px 0 6px}
+.svc-card{position:relative;display:block;border-radius:20px;overflow:hidden;text-decoration:none;color:#fff;background:var(--navy);aspect-ratio:4/5;box-shadow:0 10px 30px rgba(7,20,38,.16);transition:transform .35s cubic-bezier(.16,.84,.24,1),box-shadow .35s ease}
+.svc-card.wide{grid-column:span 3;aspect-ratio:16/10}
+.svc-card.tall{grid-column:span 2}
+.svc-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .9s cubic-bezier(.16,.84,.24,1)}
+.svc-card::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,20,38,.05) 40%,rgba(7,20,38,.82));transition:opacity .4s ease}
+.svc-card:hover{transform:translateY(-5px);box-shadow:0 22px 48px rgba(7,20,38,.28)}
+.svc-card:hover img{transform:scale(1.08)}
+.svc-card:active{transform:scale(.985)}
+.svc-card:focus-visible{outline:3px solid var(--cyan-bright);outline-offset:3px}
+.svc-card .num{position:absolute;top:14px;left:16px;z-index:2;font-size:12px;font-weight:800;letter-spacing:2px;color:#fff;background:rgba(7,20,38,.45);border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:4px 10px;backdrop-filter:blur(6px)}
+.svc-card .svc-cap{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:20px;display:flex;align-items:flex-end;gap:12px}
+.svc-card .svc-txt{flex:1;min-width:0}
+.svc-card h3{margin:0 0 3px;font-family:'Fraunces',Georgia,serif;font-size:clamp(20px,2.4vw,27px);line-height:1.12;text-shadow:0 2px 16px rgba(7,20,38,.6)}
+.svc-card p{margin:0;font-size:14.5px;color:#e6eef8;text-shadow:0 1px 10px rgba(7,20,38,.7)}
+.svc-card .go{flex:none;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(120deg,#ff5a4e,#d63a2a);color:#fff;font-size:20px;font-weight:800;box-shadow:0 10px 24px rgba(214,58,42,.45);transition:transform .3s cubic-bezier(.16,.84,.24,1)}
+.svc-card:hover .go{transform:translateX(4px) scale(1.06)}
+.svc-card .go::before{content:"→"}
+.svc-card img.pos-re{object-position:50% 0;transform:scale(1.62);transform-origin:50% 0}
+.svc-card:hover img.pos-re{transform:scale(1.74)}
+.svc-card img.pos-drone{object-position:50% 60%;transform:scale(3.4);transform-origin:76% 62%}
+.svc-card:hover img.pos-drone{transform:scale(3.65)}
+@media(max-width:860px){
+ .svc-grid{grid-template-columns:1fr 1fr;gap:12px}
+ .svc-card.wide{grid-column:span 2}
+ .svc-card.tall{grid-column:span 1;aspect-ratio:3/4}
+ .svc-card .svc-cap{padding:14px}
+ .svc-card h3{font-size:19px}
+ .svc-card.tall p,.svc-card.phone-half p{display:none}
+ .svc-card.phone-half{grid-column:span 1;aspect-ratio:3/4}
+ .svc-card .go{width:40px;height:40px;font-size:17px}
+ .svc-card .num{top:10px;left:10px}
+}
+@media(hover:none){.svc-card:hover{transform:none}.svc-card:hover img{transform:none}.svc-card:hover img.pos-re{transform:scale(1.62)}.svc-card:hover img.pos-drone{transform:scale(3.4)}.svc-card:active img{transform:scale(1.05)}.svc-card:active img.pos-re{transform:scale(1.7)}.svc-card:active img.pos-drone{transform:scale(3.55)}}
+/* plain text cards elsewhere get a real photo header */
+.svc.has-img{padding:0}
+.svc.has-img .svc-in{padding:18px 20px 20px}
+.svc img.svc-img{width:100%;height:168px;object-fit:cover;display:block;transition:transform .8s cubic-bezier(.16,.84,.24,1)}
+.svc.has-img:hover img.svc-img{transform:scale(1.06)}
+.svc img.svc-img.pos-top{object-position:center 18%}
+.svc img.svc-img.pos-drone{object-position:50% 60%;transform:scale(3.2);transform-origin:76% 62%}
+.svc.has-img:hover img.svc-img.pos-drone{transform:scale(3.45)}
+@media(hover:none){.svc.has-img:hover img.svc-img{transform:none}.svc.has-img:hover img.svc-img.pos-drone{transform:scale(3.2)}}
+/* numbered steps */
+.services.steps{counter-reset:step}
+.services.steps .svc{padding-top:64px}
+.services.steps .svc::after{counter-increment:step;content:counter(step,decimal-leading-zero);position:absolute;top:12px;left:18px;font-family:'Fraunces',Georgia,serif;font-size:34px;font-weight:700;line-height:1;background:linear-gradient(100deg,var(--coral),var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}
+/* reviews: cinematic photo band, no invented quotes or ratings */
+.reviews{position:relative;overflow:hidden;color:#fff;border:0;padding:52px 30px;background:linear-gradient(180deg,rgba(7,20,38,.55),rgba(7,20,38,.88)),url(../images/wedding/IMG_5658.jpg) center 38%/cover no-repeat}
+.reviews h2.sec{color:#fff}
+.reviews .lead{color:#e6eef8}
+.reviews .btn{animation:none}
+html[data-theme="dark"] .reviews{color:#fff}
+/* FAQ: tappable cards with a rotating plus */
+.faq{display:grid;gap:10px}
+.faq details{border:1px solid var(--line);border-radius:14px;background:var(--soft);padding:0;transition:border-color .25s ease,box-shadow .25s ease,transform .25s ease}
+.faq details:last-child{border-bottom:1px solid var(--line)}
+.faq details:hover{border-color:rgba(34,195,230,.55);box-shadow:0 10px 26px rgba(7,20,38,.1)}
+.faq details[open]{border-color:rgba(255,90,78,.5)}
+.faq summary{list-style:none;display:flex;align-items:center;gap:12px;padding:16px 18px;min-height:52px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";margin-left:auto;flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(120deg,#ff5a4e,#d63a2a);color:#fff;font-size:19px;font-weight:800;transition:transform .3s cubic-bezier(.16,.84,.24,1)}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{margin:0;padding:0 18px 16px}
+@media(prefers-reduced-motion:reduce){
+ .svc-card,.svc-card img,.svc-card .go,.svc img.svc-img,.faq details,.faq summary::after{transition:none!important}
+ .svc-card:hover{transform:none}
+ .svc-card:hover img{transform:none}
+ .svc-card:hover img.pos-re{transform:scale(1.62)}
+ .svc-card:hover img.pos-drone{transform:scale(3.4)}
+}
+
