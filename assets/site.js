@@ -129,4 +129,19 @@ try{localStorage.setItem('dbp-theme',next);}catch(e){}paint();});})();
    eagerness:'moderate'}]});
  document.head.appendChild(sc);
 }catch(e){}})();
+// premium v2: gallery images fade in as they load; reveals stagger in reading order
+(function(){
+  var reduced=false;try{reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;}catch(e){}
+  if(reduced)return;
+  document.documentElement.classList.add('imgfade');
+  document.querySelectorAll('.grid img,.card img').forEach(function(im){
+    if(im.complete&&im.naturalWidth)im.classList.add('loaded');
+    else{im.addEventListener('load',function(){im.classList.add('loaded');});im.addEventListener('error',function(){im.classList.add('loaded');});}
+  });
+  document.querySelectorAll('.cards,.grid,.services,.plans,.checks').forEach(function(group){
+    [].slice.call(group.children).forEach(function(el,i){
+      if(el.classList.contains('reveal'))el.style.transitionDelay=Math.min(i,5)*60+'ms';
+    });
+  });
+})();
 
