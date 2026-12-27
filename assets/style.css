@@ -506,5 +506,28 @@ form.inquiry input:focus,form.inquiry select:focus,form.inquiry textarea:focus{o
  header.site.scrolled .nav{padding-top:7px;padding-bottom:7px}
 }
 @media(max-width:380px){.logo{font-size:13.5px}.site-switch a{padding:5px 8px}}
+/* header collision fix (Dec 27, 2026): at phone widths the one-line
+   DAN BENOIT PHOTO wordmark overflowed its flex box into the Photo/Web
+   pill (1px gap at 390px, real overlap at 360px and under, and the
+   burger wrapped under the logo when the menu opened). Stack the
+   wordmark as a two-line lockup beside the mark instead: full-size
+   brand, clear air before the pill, burger stays on the top row. */
+@media(max-width:430px){
+ .nav{padding:9px 12px;column-gap:8px}
+ .logo{position:relative;flex:0 0 auto;width:152px;flex-wrap:wrap;row-gap:1px;padding-left:40px;font-size:16px;line-height:1.08;letter-spacing:.1px}
+ .logo .db-logo-img{position:absolute;left:0;top:50%;transform:translateY(-50%);width:33px;height:33px}
+ .logo:hover .db-logo-img{transform:translateY(-50%) rotate(-6deg) scale(1.07)}
+ .logo span{flex-basis:100%}
+ header.site .site-switch{margin-left:auto}
+ header.site .site-switch a{padding:5px 10px;font-size:13.5px}
+ .menu-btn{width:42px;height:42px}
+}
+@media(max-width:360px){
+ .nav{padding:9px 10px;column-gap:7px}
+ .logo{font-size:14px;padding-left:36px;width:134px}
+ .logo .db-logo-img{width:29px;height:29px}
+ header.site .site-switch a{padding:5px 8px;font-size:12.5px}
+ .menu-btn{width:40px;height:40px}
+}
 @media(prefers-reduced-motion:reduce){.hero h1,.hero p,.hero .btn,.intro-proof{animation:none!important;transform:none!important}}
 
