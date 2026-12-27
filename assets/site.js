@@ -34,23 +34,45 @@ setTimeout(function(){document.querySelectorAll('.reveal:not(.in)').forEach(func
     navwrap.querySelectorAll('nav a').forEach(function(a){a.addEventListener('click',function(){navwrap.classList.remove('open');btn.setAttribute('aria-expanded','false');});});
     document.addEventListener('keydown',function(e){if(e.key==='Escape'){navwrap.classList.remove('open');btn.setAttribute('aria-expanded','false');}});}
   var hdr=document.querySelector('header.site'),top=document.querySelector('.totop');
-  function onScroll(){if(hdr)hdr.classList.toggle('scrolled',window.scrollY>8);if(top)top.classList.toggle('show',window.scrollY>600);}
+  var prog=document.createElement('div');prog.className='scroll-progress';prog.setAttribute('aria-hidden','true');document.body.appendChild(prog);
+  function onScroll(){if(hdr)hdr.classList.toggle('scrolled',window.scrollY>8);if(top)top.classList.toggle('show',window.scrollY>600);var h=document.documentElement;var max=h.scrollHeight-window.innerHeight;prog.style.transform='scaleX('+(max>0?Math.min(1,window.scrollY/max):0)+')';}
   window.addEventListener('scroll',onScroll,{passive:true});onScroll();
   if(top)top.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
 })();
-// Site intro: DAN'S GATEWAY RULE (Dec 5, 2026) — plays ONCE per session (sessionStorage intro_seen); NO skip button and NO auto-dismiss: the intro stays until the visitor picks PHOTO (this site) or WEB (web.danbenoit.com). EN/FR toggle, logo/Home clicks and back-button restores never replay it.
+// Site intro / main menu: DAN'S GATEWAY RULE (Dec 5, 2026; Back fix Dec 27, 2026).
+// The gateway waits until the visitor picks PHOTO (this site) or WEB
+// (web.danbenoit.com). Picking PHOTO marks intro_seen (once per session).
+// Picking WEB must NOT mark intro_seen: it sets intro_return instead, so
+// browser Back from the web site lands on this gateway menu again with the
+// choices visible immediately (no 2.6s wait). ?menu=1 always shows the menu
+// immediately, even when intro_seen. The intro EN/FR toggle links to
+// /?menu=1 and /fr/?menu=1, so it stays in the gateway in the other
+// language. Logo/Home/header language toggle after choosing PHOTO never
+// replay the menu. No history manipulation except stripping menu=1 from
+// the URL when PHOTO is chosen, so a reload does not reshow the menu.
 (function(){var el=document.getElementById('intro');if(!el)return;
-var seen=false;try{seen=sessionStorage.getItem('intro_seen')==='1';}catch(e){}
-if(seen){el.remove();return;}
-var gone=false;
-var bye=function(){if(gone)return;gone=true;try{sessionStorage.setItem('intro_seen','1');}catch(e){}el.classList.add('bye');setTimeout(function(){if(el.parentNode)el.remove();},650);};
-var web=document.getElementById('introWeb');if(web&&location.pathname.indexOf('/fr/')===0)web.href='https://web.danbenoit.com/fr/';
-if(web)web.addEventListener('click',function(){try{sessionStorage.setItem('intro_seen','1');}catch(e){}});
+function sget(k){try{return sessionStorage.getItem(k)==='1';}catch(e){return false;}}
+function sset(k,v){try{if(v)sessionStorage.setItem(k,'1');else sessionStorage.removeItem(k);}catch(e){}}
+var menuParam=false;try{menuParam=new URLSearchParams(location.search).get('menu')==='1';}catch(e){}
+var reduced=false;try{reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;}catch(e){}
+var web=document.getElementById('introWeb');
+if(web&&location.pathname.indexOf('/fr/')===0)web.href='https://web.danbenoit.com/fr/';
 var photo=document.getElementById('introPhoto');
+var gone=false;
+function showNow(){el.classList.remove('bye');el.classList.add('show');}
+function bye(){if(gone)return;gone=true;sset('intro_seen',true);sset('intro_return',false);
+ try{var u=new URL(location.href);if(u.searchParams.has('menu')){u.searchParams.delete('menu');history.replaceState(null,'',u.pathname+u.search+u.hash);}}catch(e){}
+ el.classList.add('bye');setTimeout(function(){if(el.parentNode)el.remove();},reduced?0:650);}
+if(web)web.addEventListener('click',function(){sset('intro_return',true);});
 if(photo)photo.addEventListener('click',function(e){e.stopPropagation();bye();});
-el.addEventListener('click',function(){el.classList.add('show');});
-setTimeout(function(){el.classList.add('show');},2600);
-window.addEventListener('pageshow',function(e){if(e.persisted){try{if(sessionStorage.getItem('intro_seen')==='1'&&el.parentNode)el.remove();}catch(err){}}});})();
+var wantMenu=menuParam||sget('intro_return')||!sget('intro_seen');
+if(!wantMenu){el.remove();return;}
+if(menuParam||sget('intro_return')||reduced){showNow();}
+else{el.addEventListener('click',showNow);setTimeout(showNow,2600);}
+window.addEventListener('pageshow',function(e){if(!e.persisted)return;
+ var backToMenu=false;try{backToMenu=new URLSearchParams(location.search).get('menu')==='1';}catch(err){}
+ if((backToMenu||sget('intro_return')||!sget('intro_seen'))&&el.parentNode&&!gone){showNow();}
+ else if(sget('intro_seen')&&el.parentNode&&gone){el.remove();}});})();
 // Contact form — prefill from ?service=&date=, submit in-page via Dan's central
 // dbw-forms endpoint (Dec 15, 2026). Success shows ONLY
 // after the sender accepts (HTTP ok + ok:true). On failure the typed text
@@ -95,4 +117,16 @@ function paint(){b.querySelector('.knob').textContent=document.documentElement.g
 paint();b.addEventListener('click',function(){var h=document.documentElement;
 var next=h.getAttribute('data-theme')==='dark'?'light':'dark';h.setAttribute('data-theme',next);
 try{localStorage.setItem('dbp-theme',next);}catch(e){}paint();});})();
+// Speculation Rules: moderate same-origin prefetch (hover intent), native
+// only, feature-detected. Cross-origin Web links and the gateway choice are
+// excluded; prefetch is GET-only and never prerenders, so the gateway menu
+// and Back behaviour are untouched.
+(function(){try{
+ if(!window.HTMLScriptElement||!HTMLScriptElement.supports||!HTMLScriptElement.supports('speculationrules'))return;
+ var sc=document.createElement('script');sc.type='speculationrules';
+ sc.textContent=JSON.stringify({prefetch:[{source:'document',
+   where:{and:[{href_matches:'/*'},{not:{selector_matches:'#introWeb,#introPhoto,.site-switch a'}}]},
+   eagerness:'moderate'}]});
+ document.head.appendChild(sc);
+}catch(e){}})();
 
