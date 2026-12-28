@@ -6,7 +6,7 @@ Canonical page: https://danbenoit.com/
 
 Dan Benoit Photography and Web Solutions, Embrun, Ontario. Phone 613-889-2215, email dan@danbenoit.com. Bilingual English/French.
 
-![Dan Benoit Photography and Web Solutions](assets/banner-final.svg)
+![Dan Benoit Photography and Web Solutions](assets/banner-768.svg)
 
 ![Wedding photography by Dan Benoit Photo](images/wedding/IMG_5658.jpg)
 
