@@ -14,7 +14,7 @@ Photographie de mariage par Dan Benoit Photo, Embrun et l’Est ontarien.
 
 Des mariages à Embrun, Ottawa et dans l’Est ontarien, les moments doux, les grands moments, et tout ce qu’il y a entre les deux. Cliquez sur une photo pour l’agrandir.
 
-Forfaits mariage et tarifs, touchez pour voir
+Forfaits mariage dès 1 200 $, touchez pour voir
 
 Quatre forfaits, une idée simple : choisissez votre couverture et on s’occupe de tout le reste. Chaque forfait comprend un deuxième photographe, les fichiers numériques haute résolution et un diaporama.
 

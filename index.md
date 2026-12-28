@@ -12,7 +12,7 @@ Dan Benoit Photography and Web Solutions, Embrun, Ontario. Phone 613-889-2215, e
 
 ## Photographer in Embrun, Ontario
 
-Photography & drone videography, Embrun, Ontario
+Weddings, real estate, portraits and drone video across Eastern Ontario.
 
 ### What I do
 

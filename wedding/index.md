@@ -14,7 +14,7 @@ Wedding photography by Dan Benoit Photo, Embrun and Eastern Ontario.
 
 Weddings across Embrun, Ottawa and Eastern Ontario, the quiet moments, the big ones, and everything in between. Click any photo to view it larger.
 
-Wedding packages & pricing, tap to view
+Wedding packages from $1,200, tap to view
 
 Four packages, one simple idea: pick your coverage and everything else is taken care of. Every package includes a second photographer, high-resolution digital files and a slideshow.
 

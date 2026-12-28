@@ -1,4 +1,4 @@
-# Drone Photography in Ottawa & Eastern Ontario | Dan Benoit Photo & Web Solutions
+# Drone Photo & Video in Ottawa | Dan Benoit Photo & Web Solutions
 
 > Drone photography and video for real estate listings, farms, roofs and land across Ottawa and Eastern Ontario, by Dan Benoit Photo in Embrun. Call 613-889-2215.
 

@@ -27,9 +27,10 @@ lb.addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedT
 setTimeout(function(){document.querySelectorAll('.reveal:not(.in)').forEach(function(el){var r=el.getBoundingClientRect();if(r.top<window.innerHeight*1.4)el.classList.add('in');});},1600);
 (function(){
 var btn=document.querySelector('.menu-btn'),navwrap=document.querySelector('header.site .nav');
-if(btn&&navwrap){btn.addEventListener('click',function(){var open=navwrap.classList.toggle('open');btn.setAttribute('aria-expanded',open?'true':'false');});
-navwrap.querySelectorAll('nav a').forEach(function(a){a.addEventListener('click',function(){navwrap.classList.remove('open');btn.setAttribute('aria-expanded','false');});});
-document.addEventListener('keydown',function(e){if(e.key==='Escape'){navwrap.classList.remove('open');btn.setAttribute('aria-expanded','false');}});}
+if(btn&&navwrap){var frmenu=(document.documentElement.lang||'en').indexOf('fr')===0;function menuLabel(open){btn.setAttribute('aria-expanded',open?'true':'false');btn.setAttribute('aria-label',open?(frmenu?'Fermer le menu':'Close menu'):(frmenu?'Ouvrir le menu':'Open menu'));}
+btn.addEventListener('click',function(){menuLabel(navwrap.classList.toggle('open'));});
+navwrap.querySelectorAll('nav a').forEach(function(a){a.addEventListener('click',function(){navwrap.classList.remove('open');menuLabel(false);});});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&navwrap.classList.contains('open')){navwrap.classList.remove('open');menuLabel(false);btn.focus();}});}
 var hdr=document.querySelector('header.site'),top=document.querySelector('.totop');
 var prog=document.createElement('div');prog.className='scroll-progress';prog.setAttribute('aria-hidden','true');document.body.appendChild(prog);
 function onScroll(){if(hdr)hdr.classList.toggle('scrolled',window.scrollY>8);if(top)top.classList.toggle('show',window.scrollY>600);var h=document.documentElement;var max=h.scrollHeight-window.innerHeight;prog.style.transform='scaleX('+(max>0?Math.min(1,window.scrollY/max):0)+')';}
@@ -66,6 +67,9 @@ var svc=q.get('service'),dt=q.get('date');
 var sel=form.querySelector('[name="service"]'),dti=form.querySelector('[name="date"]');
 if(sel&&svc){for(var i=0;i<sel.options.length;i++){if(sel.options[i].value===svc)sel.selectedIndex=i;}}
 if(dti&&dt)dti.value=dt;
+var pref=form.querySelectorAll('input[name="preferred"]'),phone=form.querySelector('[name="phone"]');
+function syncPref(){var byPhone=false;pref.forEach(function(r){if(r.checked&&/phone|téléphone/i.test(r.value))byPhone=true;});if(phone)phone.required=byPhone;}
+pref.forEach(function(r){r.addEventListener('change',syncPref);});syncPref();
 var rendered=form.querySelector('input[name="rendered_at"]');
 if(rendered)rendered.value=String(Date.now());
 var T=fr?{sending:'Envoi en cours…',send:'Envoyer le message',
