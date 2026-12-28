@@ -10,7 +10,7 @@ Dan Benoit Photography and Web Solutions, Embrun, Ontario. Phone 613-889-2215, e
 
 ## Contact Dan Benoit Photo
 
-Real estate, drone, portraits, weddings and events — let's talk.
+Real estate, drone, portraits, weddings and events, let's talk.
 
 The fastest way to reach me is a call or text.
 
@@ -22,7 +22,7 @@ Phone / text: 613-889-2215 Email: Dan@DanBenoit.com Location: Embrun, Ontario, C
 
 Facebook Instagram
 
-![Daniel Benoit — Dan Benoit Photo](../images/about/dan-contact-photo.jpg)
+![Daniel Benoit, Dan Benoit Photo](../images/about/dan-contact-photo.jpg)
 
 ### Send a message
 

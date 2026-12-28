@@ -10,7 +10,7 @@ Embrun · Rockland · Eastern Ontario
 
 ## Drone Photography & Video in Embrun & Ottawa
 
-Pro aerial photos, short highlight video and full image rights, with local, fast turnaround — let's capture your listing or your business from a new perspective.
+Pro aerial photos, short highlight video and full image rights, with local, fast turnaround, let's capture your listing or your business from a new perspective.
 
 ### What's included
 
@@ -42,17 +42,17 @@ For ground-level listing photography, indoors and out, see the Real Estate Photo
 
 ### Recent work
 
-From working farms to custom homes — aerial and property work around Eastern Ontario.
+From working farms to custom homes, aerial and property work around Eastern Ontario.
 
 MorrisBel Farms, from the air.
 
-And on the ground: a custom home in Orléans, photographed for Top Grade Enterprises — a builder I’ve been shooting home renovations and backyard projects for over the past few years.
+And on the ground: a custom home in Orléans, photographed for Top Grade Enterprises, a builder I’ve been shooting home renovations and backyard projects for over the past few years.
 
 ![Collage of a Top Grade Enterprises custom home: exterior, pool, fire pit, sauna and interiors](../images/drone/fb-topgrade-collage.jpg)
 
 #### Ground level, every angle
 
-Listings and renovation projects get the full treatment: bright interiors, exteriors at their best, and the details buyers and clients notice — pools, fire pits, outdoor kitchens, saunas and the rooms that sell the home.
+Listings and renovation projects get the full treatment: bright interiors, exteriors at their best, and the details buyers and clients notice, pools, fire pits, outdoor kitchens, saunas and the rooms that sell the home.
 
 Add aerial photos and a short highlight video, and your listing or project stands out everywhere it’s shared.
 

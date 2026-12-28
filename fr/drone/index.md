@@ -10,7 +10,7 @@ Embrun · Rockland · Est ontarien
 
 ## Photo et vidéo par drone à Embrun et Ottawa
 
-Photos aériennes professionnelles, courte vidéo de présentation et droits d’image complets, avec un service local et rapide — capturons votre inscription ou votre entreprise sous un nouvel angle.
+Photos aériennes professionnelles, courte vidéo de présentation et droits d’image complets, avec un service local et rapide, capturons votre inscription ou votre entreprise sous un nouvel angle.
 
 ### Ce qui est inclus
 
@@ -42,17 +42,17 @@ Pour la photographie d’inscription au sol, dedans comme dehors, voyez la page 
 
 ### Réalisations récentes
 
-Des fermes en activité aux maisons sur mesure — travail aérien et immobilier dans l’Est ontarien.
+Des fermes en activité aux maisons sur mesure, travail aérien et immobilier dans l’Est ontarien.
 
 MorrisBel Farms, vue du ciel.
 
-Et au sol : une maison sur mesure à Orléans, photographiée pour Top Grade Enterprises — un entrepreneur pour qui je photographie des rénovations et des projets de cour arrière depuis quelques années.
+Et au sol : une maison sur mesure à Orléans, photographiée pour Top Grade Enterprises, un entrepreneur pour qui je photographie des rénovations et des projets de cour arrière depuis quelques années.
 
 ![Collage d’une maison sur mesure de Top Grade Enterprises : extérieur, piscine, foyer, sauna et intérieurs](../../images/drone/fb-topgrade-collage.jpg)
 
 #### Au sol, sous tous les angles
 
-Les inscriptions et les projets de rénovation reçoivent le traitement complet : intérieurs lumineux, extérieurs à leur meilleur, et les détails que les acheteurs remarquent — piscines, foyers, cuisines extérieures, saunas et les pièces qui vendent la maison.
+Les inscriptions et les projets de rénovation reçoivent le traitement complet : intérieurs lumineux, extérieurs à leur meilleur, et les détails que les acheteurs remarquent, piscines, foyers, cuisines extérieures, saunas et les pièces qui vendent la maison.
 
 Ajoutez des photos aériennes et une courte vidéo de présentation, et votre inscription ou votre projet se démarque partout où il est partagé.
 

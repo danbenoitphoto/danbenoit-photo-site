@@ -12,15 +12,15 @@ Dan Benoit Photography and Web Solutions, Embrun, Ontario. Phone 613-889-2215, e
 
 ## Photographer in Embrun, Ontario
 
-Photography & drone videography — Embrun, Ontario
+Photography & drone videography, Embrun, Ontario
 
 ### What I do
 
-Based in Embrun, Ontario, I photograph real estate, portraits, weddings, commercial work and events across Eastern Ontario and the Ottawa area — including aerial photo and video by drone.
+Based in Embrun, Ontario, I photograph real estate, portraits, weddings, commercial work and events across Eastern Ontario and the Ottawa area, including aerial photo and video by drone.
 
 #### Real Estate
 
-Bright, modern listing photos and video that help homes sell — for realtors and homeowners in Rockland, Embrun, Russell and Ottawa.
+Bright, modern listing photos and video that help homes sell, for realtors and homeowners in Rockland, Embrun, Russell and Ottawa.
 
 Explore real estate photography
 
@@ -40,21 +40,21 @@ Business, product and event coverage, plus live sports streaming and local sport
 
 #### Web Solutions
 
-Complete websites for local businesses — designed, built and looked after, with professional photography and drone work built right in.
+Complete websites for local businesses, designed, built and looked after, with professional photography and drone work built right in.
 
 Explore Web Solutions
 
 ### Galleries
 
-A selection of my work — click a gallery to browse.
+A selection of my work, click a gallery to browse.
 
-![Portrait — Dan Benoit Photo](images/portrait/morris.jpg)
+![Portrait, Dan Benoit Photo](images/portrait/morris.jpg)
 
-![Wedding — Dan Benoit Photo](images/wedding/IMG_5658.jpg)
+![Wedding, Dan Benoit Photo](images/wedding/IMG_5658.jpg)
 
-![Commercial — Dan Benoit Photo](images/commercial/136350035_n.jpg)
+![Commercial, Dan Benoit Photo](images/commercial/136350035_n.jpg)
 
-![Events — Dan Benoit Photo](images/covers/events-cover.jpg)
+![Events, Dan Benoit Photo](images/covers/events-cover.jpg)
 
 ### What clients say
 
@@ -68,11 +68,11 @@ Four packages, from $1,200 to $2,000. Every package includes a second photograph
 
 Do you photograph real estate listings?
 
-Yes — listing photography for homes and businesses across Embrun, Ottawa and Eastern Ontario.
+Yes, listing photography for homes and businesses across Embrun, Ottawa and Eastern Ontario.
 
 Do you offer drone photo and video?
 
-Yes — drone photography and videography are part of the service.
+Yes, drone photography and videography are part of the service.
 
 Where are you based, and how far do you travel?
 
@@ -80,7 +80,7 @@ Dan Benoit Photo is based in Embrun, Ontario, and serves Ottawa and Eastern Onta
 
 Do you live-stream youth sports?
 
-Yes — live-streamed sports coverage is one of the services offered.
+Yes, live-streamed sports coverage is one of the services offered.
 
 How do I book?
 

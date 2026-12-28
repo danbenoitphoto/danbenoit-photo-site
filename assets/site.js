@@ -1,17 +1,17 @@
-// Dan Benoit Photo — reveal-on-scroll + lightbox
+// Dan Benoit Photo, reveal-on-scroll + lightbox
 (function(){
   var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.08});
   document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
   var figs=[].slice.call(document.querySelectorAll('.grid figure'));
   if(!figs.length)return;
-  var lb=document.createElement('div');lb.className='lb';lb.setAttribute('role','dialog');lb.setAttribute('aria-modal','true');lb.setAttribute('aria-label','Photo viewer');
-  lb.innerHTML='<button class="close" aria-label="Close">\u00d7</button><img alt=""><div class="bar"><button class="prev" aria-label="Previous photo">\u2039</button><span class="count"></span><button class="next" aria-label="Next photo">\u203a</button></div>';
+  var lb=document.createElement('div');lb.className='lb';lb.setAttribute('role','dialog');lb.setAttribute('aria-modal','true');var frlb=(document.documentElement.lang||'en').indexOf('fr')===0;lb.setAttribute('aria-label',frlb?'Visionneuse de photos':'Photo viewer');
+  lb.innerHTML='<button type="button" class="close" aria-label="'+(frlb?'Fermer':'Close')+'">\u00d7</button><img alt=""><div class="bar"><button type="button" class="prev" aria-label="'+(frlb?'Photo précédente':'Previous photo')+'">\u2039</button><span class="count" aria-live="polite"></span><button type="button" class="next" aria-label="'+(frlb?'Photo suivante':'Next photo')+'">\u203a</button></div>';
   document.body.appendChild(lb);
   var img=lb.querySelector('img'),count=lb.querySelector('.count'),i=0,lastFocus=null;
   function show(n){i=(n+figs.length)%figs.length;var f=figs[i],full=f.getAttribute('data-full'),alt=f.querySelector('img').getAttribute('alt')||'';img.src=full;img.alt=alt;count.textContent=(i+1)+' / '+figs.length;}
   function open(n){lastFocus=document.activeElement;show(n);lb.classList.add('open');document.body.style.overflow='hidden';lb.querySelector('.close').focus();}
   function close(){lb.classList.remove('open');document.body.style.overflow='';img.src='';if(lastFocus)lastFocus.focus();}
-  figs.forEach(function(f,n){f.addEventListener('click',function(){open(n);});f.setAttribute('tabindex','0');f.addEventListener('keydown',function(e){if(e.key==='Enter')open(n);});});
+  figs.forEach(function(f,n){var b=f.querySelector('.lb-open')||f;b.addEventListener('click',function(){open(n);});});
   lb.querySelector('.close').addEventListener('click',close);
   lb.querySelector('.prev').addEventListener('click',function(){show(i-1);});
   lb.querySelector('.next').addEventListener('click',function(){show(i+1);});
@@ -73,7 +73,7 @@ window.addEventListener('pageshow',function(e){if(!e.persisted)return;
  var backToMenu=false;try{backToMenu=new URLSearchParams(location.search).get('menu')==='1';}catch(err){}
  if((backToMenu||sget('intro_return')||!sget('intro_seen'))&&el.parentNode&&!gone){showNow();}
  else if(sget('intro_seen')&&el.parentNode&&gone){el.remove();}});})();
-// Contact form — prefill from ?service=&date=, submit in-page via Dan's central
+// Contact form, prefill from ?service=&date=, submit in-page via Dan's central
 // dbw-forms endpoint (Dec 15, 2026). Success shows ONLY
 // after the sender accepts (HTTP ok + ok:true). On failure the typed text
 // stays put and an honest error shows the call/email fallback. No mail app.
@@ -113,7 +113,7 @@ document.querySelectorAll("[data-year]").forEach(function(el){el.textContent=new
 
 /* animated light/dark switch (Dan, Dec 10 2026) */
 (function(){var b=document.querySelector('.theme-switch');if(!b)return;
-function paint(){b.querySelector('.knob').textContent=document.documentElement.getAttribute('data-theme')==='dark'?'☾':'☀';}
+function paint(){b.setAttribute('aria-pressed',document.documentElement.getAttribute('data-theme')==='dark'?'true':'false');}
 paint();b.addEventListener('click',function(){var h=document.documentElement;
 var next=h.getAttribute('data-theme')==='dark'?'light':'dark';h.setAttribute('data-theme',next);
 try{localStorage.setItem('dbp-theme',next);}catch(e){}paint();});})();

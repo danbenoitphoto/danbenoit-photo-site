@@ -1,6 +1,6 @@
 # Wedding Photography in Embrun & Ottawa | Dan Benoit Photo & Web Solutions
 
-> Wedding photography by Dan Benoit Photo — Embrun, Ottawa and Eastern Ontario weddings, from getting ready to the last dance. Call 613-889-2215.
+> Wedding photography by Dan Benoit Photo, Embrun, Ottawa and Eastern Ontario weddings, from getting ready to the last dance. Call 613-889-2215.
 
 Canonical page: https://danbenoit.com/wedding/
 
@@ -12,9 +12,9 @@ Dan Benoit Photography and Web Solutions, Embrun, Ontario. Phone 613-889-2215, e
 
 Wedding photography by Dan Benoit Photo, Embrun and Eastern Ontario.
 
-Weddings across Embrun, Ottawa and Eastern Ontario — the quiet moments, the big ones, and everything in between. Click any photo to view it larger.
+Weddings across Embrun, Ottawa and Eastern Ontario, the quiet moments, the big ones, and everything in between. Click any photo to view it larger.
 
-Wedding packages & pricing — tap to view
+Wedding packages & pricing, tap to view
 
 Four packages, one simple idea: pick your coverage and everything else is taken care of. Every package includes a second photographer, high-resolution digital files and a slideshow.
 

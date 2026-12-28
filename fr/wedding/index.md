@@ -1,6 +1,6 @@
 # Photographie de mariage à Embrun et Ottawa | Dan Benoit Photo & Solutions Web
 
-> Photographie de mariage par Dan Benoit Photo — mariages à Embrun, Ottawa et dans l’Est ontarien, des préparatifs à la dernière danse. Appelez le 613-889-2215.
+> Photographie de mariage par Dan Benoit Photo, mariages à Embrun, Ottawa et dans l’Est ontarien, des préparatifs à la dernière danse. Appelez le 613-889-2215.
 
 Canonical page: https://danbenoit.com/fr/wedding/
 
@@ -12,9 +12,9 @@ Dan Benoit Photography and Web Solutions, Embrun, Ontario. Phone 613-889-2215, e
 
 Photographie de mariage par Dan Benoit Photo, Embrun et l’Est ontarien.
 
-Des mariages à Embrun, Ottawa et dans l’Est ontarien — les moments doux, les grands moments, et tout ce qu’il y a entre les deux. Cliquez sur une photo pour l’agrandir.
+Des mariages à Embrun, Ottawa et dans l’Est ontarien, les moments doux, les grands moments, et tout ce qu’il y a entre les deux. Cliquez sur une photo pour l’agrandir.
 
-Forfaits mariage et tarifs — touchez pour voir
+Forfaits mariage et tarifs, touchez pour voir
 
 Quatre forfaits, une idée simple : choisissez votre couverture et on s’occupe de tout le reste. Chaque forfait comprend un deuxième photographe, les fichiers numériques haute résolution et un diaporama.
 

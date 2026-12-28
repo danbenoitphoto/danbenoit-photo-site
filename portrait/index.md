@@ -12,7 +12,7 @@ Dan Benoit Photography and Web Solutions, Embrun, Ontario. Phone 613-889-2215, e
 
 Portraits and family sessions by Dan Benoit Photo, Embrun, Ontario.
 
-Family, newborn, graduation and professional portraits, photographed in Embrun and across the Ottawa area — relaxed sessions and bright, modern editing. Click any photo to view it larger.
+Family, newborn, graduation and professional portraits, photographed in Embrun and across the Ottawa area, relaxed sessions and bright, modern editing. Click any photo to view it larger.
 
 ![Portrait photography by Dan Benoit Photo](../images/portrait/thumbs/morris.jpg)
 

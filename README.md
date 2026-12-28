@@ -1,4 +1,4 @@
-# Dan Benoit Photo — danbenoit.com (free static site)
+# Dan Benoit Photo, danbenoit.com (free static site)
 
 Plain HTML/CSS/JS, no build step. Deployable as-is to GitHub Pages
 (CNAME file included: danbenoit.com) or Cloudflare Pages.
@@ -10,7 +10,7 @@ Plain HTML/CSS/JS, no build step. Deployable as-is to GitHub Pages
 - Built by Muse from the live Squarespace site on Oct 22, 2026 (all 137
   gallery photos, web-sized, EXIF stripped). See the completion prompt
   from Muse for the remaining launch steps (GitHub repo, DNS at
-  Namecheap — leave MX email records untouched — HTTPS check, then
+  Namecheap, leave MX email records untouched, HTTPS check, then
   cancel Squarespace).
 
 ## v2 polish (Muse, Oct 22, 2026)
@@ -24,7 +24,7 @@ Plain HTML/CSS/JS, no build step. Deployable as-is to GitHub Pages
 - All animation stays transform/opacity and is disabled under
   prefers-reduced-motion
 
-## v3 (Muse, Oct 22, 2026 — Dan: "other pages seem to just be text")
+## v3 (Muse, Oct 22, 2026, Dan: "other pages seem to just be text")
 - Root cause found: gallery photos were hidden until a scroll animation
   ran, so any preview without JS showed blank galleries. FIXED for good:
   content is now hidden ONLY when JavaScript is actually running
@@ -38,7 +38,7 @@ Plain HTML/CSS/JS, no build step. Deployable as-is to GitHub Pages
   desktop) and prev/next gallery photo-nav at the bottom of each gallery.
 - Footer redesigned: dark, big serif wordmark, full page nav.
 
-## v4 (Muse, Oct 25, 2026 — Facebook picks integrated, Dan approved)
+## v4 (Muse, Oct 25, 2026, Facebook picks integrated, Dan approved)
 - 12 Facebook photos added to galleries (149 total): Portrait +2 newborn
   (Matteo), Wedding +2 (wine cellar, bouquets), Commercial +2 (Louis
   L'artisan kitchen), Events +3 (ING build day 2010), Art +3 (door
@@ -46,11 +46,11 @@ Plain HTML/CSS/JS, no build step. Deployable as-is to GitHub Pages
 - Drone & Real Estate page: new "Recent work" section (Top Grade
   Orléans backyard feature photo + project collage) and "See it in
   motion" with Dan's home/drone promo video embedded
-  (youtube-nocookie, youtu.be/yolAdQs6z9w — found via his Facebook Page).
-- Facebook files are web copies, not camera originals — swap originals
+  (youtube-nocookie, youtu.be/yolAdQs6z9w, found via his Facebook Page).
+- Facebook files are web copies, not camera originals, swap originals
   in before launch where available (wedding pair is ~400-600px).
 
-## v5 (Muse, Oct 25, 2026 — Dan's v4-preview feedback)
+## v5 (Muse, Oct 25, 2026, Dan's v4-preview feedback)
 - Nav order: Home, About, Contact, Portrait, Wedding, Drone, Commercial,
   Events, Live Stream Sports (Portrait kept by Muse's call; flagged to Dan)
 - Art and Door Project pages removed at Dan's request

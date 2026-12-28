@@ -10,21 +10,21 @@ Embrun · Prescott-Russell · Est ontarien
 
 ## Sites Web pour les entreprises locales d’Embrun et de l’Est ontarien
 
-Vos clients vous cherchent en ligne avant même de vous appeler. Nous concevons et réalisons des sites Web rapides, modernes et bilingues qui font la bonne première impression — planifiés, rédigés, photographiés et entretenus, le tout sous un même toit.
+Vos clients vous cherchent en ligne avant même de vous appeler. Nous concevons et réalisons des sites Web rapides, modernes et bilingues qui font la bonne première impression, planifiés, rédigés, photographiés et entretenus, le tout sous un même toit.
 
 ### Aucun projet trop grand ni trop petit
 
-Un site d’une page pour un entrepreneur solo. Un site de location bilingue avec réservation en ligne. Une vitrine complète pour une entreprise en croissance. Si ça prend un site Web, nous pouvons le construire — et nous traitons votre projet comme si c’était notre propre entreprise, parce que notre nom y est associé aussi.
+Un site d’une page pour un entrepreneur solo. Un site de location bilingue avec réservation en ligne. Une vitrine complète pour une entreprise en croissance. Si ça prend un site Web, nous pouvons le construire, et nous traitons votre projet comme si c’était notre propre entreprise, parce que notre nom y est associé aussi.
 
 ### Ce que nous construisons
 
 #### Sites Web sur mesure
 
-Conçus autour de votre entreprise et pensés pour charger vite sur tous les téléphones — en anglais, en français, ou entièrement bilingues.
+Conçus autour de votre entreprise et pensés pour charger vite sur tous les téléphones, en anglais, en français, ou entièrement bilingues.
 
 #### Refontes de sites Web
 
-Coincé avec un vieux site Wix, Squarespace ou GoDaddy — ou vous payez trop cher pour lui? Nous le reconstruisons moderne, plus rapide et moins coûteux, et nous transférons votre domaine avec soin. Ce site même est l’une de nos refontes.
+Coincé avec un vieux site Wix, Squarespace ou GoDaddy, ou vous payez trop cher pour lui? Nous le reconstruisons moderne, plus rapide et moins coûteux, et nous transférons votre domaine avec soin. Ce site même est l’une de nos refontes.
 
 #### Sites immobiliers et de propriétés
 
@@ -36,13 +36,13 @@ Des sites pour entrepreneurs, électriciens, cliniques, commerces et restaurants
 
 #### Photo et vidéo intégrées
 
-Nous sommes photographes d’abord : chaque site peut inclure des photos professionnelles, de la vidéo par drone et des visites de votre entreprise ou propriété — votre vrai travail, jamais des photos génériques d’inconnus.
+Nous sommes photographes d’abord : chaque site peut inclure des photos professionnelles, de la vidéo par drone et des visites de votre entreprise ou propriété, votre vrai travail, jamais des photos génériques d’inconnus.
 
 #### Des forfaits d’entretien complets
 
-Hébergement, mises à jour et sécurité pris en charge, plus un rapport mensuel en langage clair sur vos visiteurs et vos demandes. Vous gérez votre entreprise — nous gérons le site Web.
+Hébergement, mises à jour et sécurité pris en charge, plus un rapport mensuel en langage clair sur vos visiteurs et vos demandes. Vous gérez votre entreprise, nous gérons le site Web.
 
-### Pensé selon vos besoins — et votre budget
+### Pensé selon vos besoins, et votre budget
 
 La création de site web est à 1 495 $ CA tout inclus, moitié au départ et moitié au lancement, bilingue FR/EN. Le forfait Care est à 495 $ CA par année pour l'hébergement, les mises à jour et les vérifications Google et recherche IA. Tous les détails sur web.danbenoit.com .
 
@@ -80,19 +80,19 @@ La création de site web est à 1 495 $ CA tout inclus, moitié au départ et mo
 
 ### Réalisations récentes
 
-#### Château 632 — Rockland
+#### Château 632, Rockland
 
 Site bilingue pour une nouvelle résidence pour personnes de 55 ans et plus : suites, prix, galeries photos et réservation de visites.
 
 Visitez le site
 
-#### 179 Old Highway 17 — Plantagenet
+#### 179 Old Highway 17, Plantagenet
 
 Site de location commerciale avec visite vidéo, galerie photos et demandes de visite pour un espace de clinique de 4 000 pi².
 
-#### Dan Benoit Photo — ce site
+#### Dan Benoit Photo, ce site
 
-Retiré d’un site à modèles et reconstruit exactement à mon goût — courriel, domaine et fiches Google tous conservés intacts.
+Retiré d’un site à modèles et reconstruit exactement à mon goût, courriel, domaine et fiches Google tous conservés intacts.
 
 Plus des réalisations récentes pour une agence immobilière, un entrepreneur électricien et un constructeur d’habitations, ici même dans Prescott-Russell.
 
@@ -104,7 +104,7 @@ Un appel gratuit au sujet de votre entreprise, de vos clients et de ce que votre
 
 #### 2. On conçoit et on construit
 
-Vous voyez un vrai aperçu fonctionnel de votre site avant la mise en ligne — et nous le révisons ensemble.
+Vous voyez un vrai aperçu fonctionnel de votre site avant la mise en ligne, et nous le révisons ensemble.
 
 #### 3. On lance ça comme il faut
 
@@ -112,10 +112,10 @@ Domaine, courriel, fiche Google Entreprise et référencement gérés avec soin,
 
 #### 4. On s’en occupe
 
-Mises à jour, hébergement et rapport mensuel en langage clair — votre site continue de travailler pendant que vous travaillez.
+Mises à jour, hébergement et rapport mensuel en langage clair, votre site continue de travailler pendant que vous travaillez.
 
 ### Parlez-nous de votre projet
 
-Appelez ou textez 613-889-2215 ou écrivez à Dan@DanBenoit.com — dites-nous ce que vous construisez et nous vous dirons honnêtement ce qu’il faut.
+Appelez ou textez 613-889-2215 ou écrivez à Dan@DanBenoit.com, dites-nous ce que vous construisez et nous vous dirons honnêtement ce qu’il faut.
 
 Notre studio Web dédié : web.danbenoit.com

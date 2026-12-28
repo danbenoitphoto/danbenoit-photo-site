@@ -1,6 +1,6 @@
 # Event Photography in Embrun & Ottawa | Dan Benoit Photo & Web Solutions
 
-> Event photography by Dan Benoit Photo in Embrun, Ontario — community, corporate and family events across Ottawa and Eastern Ontario. Call 613-889-2215.
+> Event photography by Dan Benoit Photo in Embrun, Ontario, community, corporate and family events across Ottawa and Eastern Ontario. Call 613-889-2215.
 
 Canonical page: https://danbenoit.com/events/
 
